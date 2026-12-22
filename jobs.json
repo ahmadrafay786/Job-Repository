@@ -1,9 +1,9 @@
 {
- "checkedAt": "2026-12-22T10:38:41.051Z",
+ "checkedAt": "2026-12-22T10:45:59.572Z",
  "sites": [
   {
    "name": "Punjab PSC",
-   "ok": false,
+   "ok": true,
    "lastOk": "2026-12-22",
    "url": "https://www.ppsc.gop.pk/Jobs.aspx"
   },

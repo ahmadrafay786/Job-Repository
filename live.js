@@ -1,14 +1,13 @@
 // Written by update.mjs. Do not edit.
 const LIVE = {
- "checkedAt": "2026-12-22T10:38:41.051Z",
+ "checkedAt": "2026-12-22T10:45:59.572Z",
  "sites": [
   {
    "key": "ppsc",
    "name": "Punjab PSC",
    "url": "https://www.ppsc.gop.pk/Jobs.aspx",
-   "ok": false,
-   "lastOk": "2026-12-22",
-   "error": "fetch failed"
+   "ok": true,
+   "lastOk": "2026-12-22"
   },
   {
    "key": "psca",
@@ -30,7 +29,7 @@ const LIVE = {
    "url": "https://www.fpsc.gov.pk/jobs",
    "ok": false,
    "lastOk": "2026-12-01",
-   "error": "fetch failed"
+   "error": "page read but no listings recognised"
   }
  ],
  "items": [
