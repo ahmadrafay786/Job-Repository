@@ -1,0 +1,1120 @@
+{
+ "checkedAt": "2026-12-22T10:08:38.368Z",
+ "sites": [
+  {
+   "name": "Punjab PSC",
+   "ok": true,
+   "lastOk": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+  },
+  {
+   "name": "Punjab Safe Cities",
+   "ok": true,
+   "lastOk": "2026-12-22",
+   "url": "https://psca.gop.pk/career/"
+  },
+  {
+   "name": "CPPA-G",
+   "ok": true,
+   "lastOk": "2026-12-22",
+   "url": "https://www.cppa.gov.pk/career"
+  },
+  {
+   "name": "Federal PSC",
+   "ok": false,
+   "lastOk": "2026-12-01",
+   "url": "https://www.fpsc.gov.pk/jobs"
+  }
+ ],
+ "jobs": [
+  {
+   "id": "reviewed|Board of Revenue Punjab / PDMA (PPSC 60-RG/2026)|Assistant IT, BS-16 (6 posts)",
+   "title": "Assistant IT, BS-16 (6 posts)",
+   "org": "Board of Revenue Punjab / PDMA (PPSC 60-RG/2026)",
+   "city": "Anywhere in Punjab",
+   "deadline": "2026-12-07",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.ppsc.gop.pk/",
+   "domicile": "Punjab",
+   "minAge": 22,
+   "maxAge": 33,
+   "expMonths": 0,
+   "req": "BS (Hons) in CS, IT, SE or CS Engineering, at least 2nd division. No experience required. 100-mark subject MCQ test.",
+   "check": [
+    "Your degree must be at least 2nd division. Have marks or percentage proof: the extract says CGPA alone is not accepted.",
+    "Other websites report a 3-year contract."
+   ],
+   "block": null,
+   "ready": true,
+   "priority": 1,
+   "note": null,
+   "pay": {
+    "type": "estimate",
+    "text": "About Rs 70,000 – 100,000 / month gross",
+    "sort": 70000,
+    "note": "My rough estimate, not an official figure. The federal BPS-16 starting basic is Rs 33,720 (Rs 36,080 with 7% relief) before other allowances. Punjab or contract pay may differ."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "PPSC (apply here)",
+     "url": "https://www.ppsc.gop.pk/"
+    },
+    {
+     "name": "Advertisement extracts (third party)",
+     "url": "https://pakuran.com/ppsc-advertisement-13-2026/"
+    },
+    {
+     "name": "BPS-16 federal pay scale (third party)",
+     "url": "https://pakjobsolution.com/bps-16-salary-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|NADRA (contract)|Deputy Assistant Director (Database Administrator)",
+   "title": "Deputy Assistant Director (Database Administrator)",
+   "org": "NADRA (contract)",
+   "city": "Islamabad",
+   "deadline": "2026-12-06",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://careers.nadra.gov.pk/JobListing",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": 30,
+   "expMonths": 0,
+   "req": "4-year BS in CS, IT or SE. 1 year of experience preferred. Database administration in Oracle, SQL Server, MySQL or Teradata; strong SQL.",
+   "check": [
+    "Apply if your work includes database administration, for example SQL Server tuning, backups or ETL.",
+    "Degree must be HEC attested."
+   ],
+   "block": null,
+   "ready": false,
+   "priority": 2,
+   "note": null,
+   "pay": {
+    "type": "estimate",
+    "text": "Rs 70,000 – 220,000 / month",
+    "sort": 70000,
+    "note": "Not in the advertisement. Unofficial websites disagree widely (about 70k–100k on one, 90k–220k on another). Do not rely on it."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "NADRA careers (official)",
+     "url": "https://careers.nadra.gov.pk/JobListing"
+    },
+    {
+     "name": "NADRA pay estimate A (third party)",
+     "url": "https://rozgarkro.com/nadra-jobs-2026/"
+    },
+    {
+     "name": "NADRA pay estimate B (third party)",
+     "url": "https://thenokri.com/pakistan-salary-insights/nadra-salary-pakistan/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Punjab Safe Cities Authority (contract)|Deputy Executive: Software Engineer / Full Stack Developer",
+   "title": "Deputy Executive: Software Engineer / Full Stack Developer",
+   "org": "Punjab Safe Cities Authority (contract)",
+   "city": "Check job description (authority is based in Lahore)",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": "Software engineering role. Detailed requirements not confirmed.",
+   "check": [
+    "Experience, age and degree rules are not in the advertisement. Read the job description first.",
+    "Internships, part-time and self-employed work do not count as experience."
+   ],
+   "block": null,
+   "ready": false,
+   "priority": 3,
+   "note": null,
+   "pay": {
+    "type": "advertised",
+    "text": "Rs 200,000 / month",
+    "sort": 200000,
+    "note": "Salary package printed in the official advertisement. Take-home pay after tax is lower."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "Safe Cities advertisement (official)",
+     "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf"
+    },
+    {
+     "name": "Safe Cities application portal",
+     "url": "https://hr.psca.gop.pk/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Punjab Safe Cities Authority (contract)|Deputy Executive: Software Engineer / Mobile App Developer",
+   "title": "Deputy Executive: Software Engineer / Mobile App Developer",
+   "org": "Punjab Safe Cities Authority (contract)",
+   "city": "Check job description (authority is based in Lahore)",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": "Mobile development role. Detailed requirements not confirmed.",
+   "check": [
+    "Experience, age and degree rules are not in the advertisement. Read the job description first.",
+    "Internships, part-time and self-employed work do not count as experience."
+   ],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "advertised",
+    "text": "Rs 200,000 / month",
+    "sort": 200000,
+    "note": "Salary package printed in the official advertisement. Take-home pay after tax is lower."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "Safe Cities advertisement (official)",
+     "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf"
+    },
+    {
+     "name": "Safe Cities application portal",
+     "url": "https://hr.psca.gop.pk/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Punjab Safe Cities Authority (contract)|Deputy Executive Officer: DevOps, Database or Quality Assurance",
+   "title": "Deputy Executive Officer: DevOps, Database or Quality Assurance",
+   "org": "Punjab Safe Cities Authority (contract)",
+   "city": "Check job description (authority is based in Lahore)",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": "Separate posts. Detailed requirements not confirmed.",
+   "check": [
+    "Experience, age and degree rules are not in the advertisement. Read the job description first.",
+    "Internships, part-time and self-employed work do not count as experience."
+   ],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "advertised",
+    "text": "Rs 200,000 / month",
+    "sort": 200000,
+    "note": "Salary package printed in the official advertisement. Take-home pay after tax is lower."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "Safe Cities advertisement (official)",
+     "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf"
+    },
+    {
+     "name": "Safe Cities application portal",
+     "url": "https://hr.psca.gop.pk/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Punjab Safe Cities Authority (contract)|Assistant Executive Officer: Databases, System Admin, Cyber Security or AI/ML",
+   "title": "Assistant Executive Officer: Databases, System Admin, Cyber Security or AI/ML",
+   "org": "Punjab Safe Cities Authority (contract)",
+   "city": "Check job description (authority is based in Lahore)",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": "Separate posts. Detailed requirements not confirmed.",
+   "check": [
+    "Experience, age and degree rules are not in the advertisement. Read the job description first.",
+    "Internships, part-time and self-employed work do not count as experience."
+   ],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "advertised",
+    "text": "Rs 150,000 / month",
+    "sort": 150000,
+    "note": "Salary package printed in the official advertisement. Take-home pay after tax is lower."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "Safe Cities advertisement (official)",
+     "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf"
+    },
+    {
+     "name": "Safe Cities application portal",
+     "url": "https://hr.psca.gop.pk/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Punjab Safe Cities Authority (contract)|Junior Executive Officer: AI/ML",
+   "title": "Junior Executive Officer: AI/ML",
+   "org": "Punjab Safe Cities Authority (contract)",
+   "city": "Check job description (authority is based in Lahore)",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": "Detailed requirements not confirmed.",
+   "check": [
+    "Experience, age and degree rules are not in the advertisement. Read the job description first.",
+    "Internships, part-time and self-employed work do not count as experience."
+   ],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "advertised",
+    "text": "Rs 100,000 / month",
+    "sort": 100000,
+    "note": "Salary package printed in the official advertisement. Take-home pay after tax is lower."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "Safe Cities advertisement (official)",
+     "url": "https://psca.gop.pk/wp-content/uploads/2026/11/Advertisement-26-Nov-2026-1.pdf"
+    },
+    {
+     "name": "Safe Cities application portal",
+     "url": "https://hr.psca.gop.pk/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|NADRA (contract)|Assistant Director (Data Modeler)",
+   "title": "Assistant Director (Data Modeler)",
+   "org": "NADRA (contract)",
+   "city": "Islamabad",
+   "deadline": "2026-12-06",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://careers.nadra.gov.pk/JobListing",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": 37,
+   "expMonths": 0,
+   "req": "BS in CS, SE or related. At least 2 years in data modelling, database design, data management or warehousing.",
+   "check": [
+    "The 2 years must be relevant data work, not just general software development. Ask whether pre-degree work counts."
+   ],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "estimate",
+    "text": "Rs 90,000 – 220,000 / month",
+    "sort": 90000,
+    "note": "Not in the advertisement. General Assistant Director figures from unofficial websites, which disagree widely."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "NADRA careers (official)",
+     "url": "https://careers.nadra.gov.pk/JobListing"
+    },
+    {
+     "name": "NADRA pay estimate A (third party)",
+     "url": "https://rozgarkro.com/nadra-jobs-2026/"
+    },
+    {
+     "name": "NADRA pay estimate B (third party)",
+     "url": "https://thenokri.com/pakistan-salary-insights/nadra-salary-pakistan/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Counter Terrorism Department, Punjab Police (PPSC)|Software Developer, BS-17",
+   "title": "Software Developer, BS-17",
+   "org": "Counter Terrorism Department, Punjab Police (PPSC)",
+   "city": "Anywhere in Punjab",
+   "deadline": "2026-12-07",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.ppsc.gop.pk/",
+   "domicile": "Punjab",
+   "minAge": 25,
+   "maxAge": 40,
+   "expMonths": 24,
+   "req": "2 years as a Java, PHP or .NET developer. Only experience after the degree counts.",
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": "Physical standards were not seen in the extract for this post. Read the official advertisement.",
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "No reliable figure found. Check the job description on the PPSC website."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "PPSC (apply here)",
+     "url": "https://www.ppsc.gop.pk/"
+    },
+    {
+     "name": "Advertisement extracts (third party)",
+     "url": "https://pakuran.com/ppsc-advertisement-13-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Counter Terrorism Department, Punjab Police (PPSC)|Analyst Associate, BS-16",
+   "title": "Analyst Associate, BS-16",
+   "org": "Counter Terrorism Department, Punjab Police (PPSC)",
+   "city": "Anywhere in Punjab",
+   "deadline": "2026-12-07",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.ppsc.gop.pk/",
+   "domicile": "Punjab",
+   "minAge": 25,
+   "maxAge": 40,
+   "expMonths": 12,
+   "req": "BS Computer Science. 1 year in investigation, malware, intrusion detection or digital forensics.",
+   "check": [],
+   "block": "Needs 1 year of specified security or forensics experience. General software development is unlikely to count.",
+   "ready": false,
+   "priority": 9,
+   "note": "Physical standards were not seen in the extract for this post. Read the official advertisement.",
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "No reliable figure found. Check the job description on the PPSC website."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "PPSC (apply here)",
+     "url": "https://www.ppsc.gop.pk/"
+    },
+    {
+     "name": "Advertisement extracts (third party)",
+     "url": "https://pakuran.com/ppsc-advertisement-13-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Counter Terrorism Department, Punjab Police (PPSC)|Oracle Developer, BS-16",
+   "title": "Oracle Developer, BS-16",
+   "org": "Counter Terrorism Department, Punjab Police (PPSC)",
+   "city": "Anywhere in Punjab",
+   "deadline": "2026-12-07",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.ppsc.gop.pk/",
+   "domicile": "Punjab",
+   "minAge": 25,
+   "maxAge": 40,
+   "expMonths": 12,
+   "req": "1 year as an Oracle Developer.",
+   "check": [],
+   "block": "Needs 1 year as an Oracle Developer.",
+   "ready": false,
+   "priority": 9,
+   "note": "Physical standards were not seen in the extract for this post. Read the official advertisement.",
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "No reliable figure found. Check the job description on the PPSC website."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "PPSC (apply here)",
+     "url": "https://www.ppsc.gop.pk/"
+    },
+    {
+     "name": "Advertisement extracts (third party)",
+     "url": "https://pakuran.com/ppsc-advertisement-13-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Counter Terrorism Department, Punjab Police (PPSC)|Cyber security posts, BS-16 and BS-17",
+   "title": "Cyber security posts, BS-16 and BS-17",
+   "org": "Counter Terrorism Department, Punjab Police (PPSC)",
+   "city": "Anywhere in Punjab",
+   "deadline": "2026-12-07",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.ppsc.gop.pk/",
+   "domicile": "Punjab",
+   "minAge": 25,
+   "maxAge": 40,
+   "expMonths": 12,
+   "req": "1–2 years of relevant security experience and TWO listed certificates (differs by post).",
+   "check": [],
+   "block": "Needs security experience and two certificates. Skip unless you hold both.",
+   "ready": false,
+   "priority": 9,
+   "note": "Physical standards were not seen in the extract for this post. Read the official advertisement.",
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "No reliable figure found. Check the job description on the PPSC website."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "PPSC (apply here)",
+     "url": "https://www.ppsc.gop.pk/"
+    },
+    {
+     "name": "Advertisement extracts (third party)",
+     "url": "https://pakuran.com/ppsc-advertisement-13-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|NADRA (contract)|Deputy Assistant Director (Technical)",
+   "title": "Deputy Assistant Director (Technical)",
+   "org": "NADRA (contract)",
+   "city": "Chaghi, Balochistan",
+   "deadline": "2026-12-06",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://careers.nadra.gov.pk/JobListing",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": 30,
+   "expMonths": 12,
+   "req": "1 year after the degree in IT infrastructure, communication and network operations.",
+   "check": [],
+   "block": "Needs infrastructure and network experience, which differs from software development. Check local hiring rules too.",
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "estimate",
+    "text": "Rs 70,000 – 220,000 / month",
+    "sort": 70000,
+    "note": "Not in the advertisement. Unofficial websites disagree widely (about 70k–100k on one, 90k–220k on another). Do not rely on it."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "NADRA careers (official)",
+     "url": "https://careers.nadra.gov.pk/JobListing"
+    },
+    {
+     "name": "NADRA pay estimate A (third party)",
+     "url": "https://rozgarkro.com/nadra-jobs-2026/"
+    },
+    {
+     "name": "NADRA pay estimate B (third party)",
+     "url": "https://thenokri.com/pakistan-salary-insights/nadra-salary-pakistan/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|NADRA (contract)|Assistant Director (Cyber Threat Intelligence)",
+   "title": "Assistant Director (Cyber Threat Intelligence)",
+   "org": "NADRA (contract)",
+   "city": "Islamabad",
+   "deadline": "2026-12-13",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://careers.nadra.gov.pk/JobListing",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": 37,
+   "expMonths": 24,
+   "req": "2–3 years of cyber security experience after graduation.",
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "No reliable figure for this post."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "NADRA careers (official)",
+     "url": "https://careers.nadra.gov.pk/JobListing"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|CPPA-G|Assistant Manager IT (Oracle APEX Developer)",
+   "title": "Assistant Manager IT (Oracle APEX Developer)",
+   "org": "CPPA-G",
+   "city": "Islamabad",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.cppa.gov.pk/career",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": 35,
+   "expMonths": 36,
+   "req": "3 years of Oracle development experience after the degree.",
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "No reliable figure found."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "CPPA-G careers (official)",
+     "url": "https://www.cppa.gov.pk/career"
+    },
+    {
+     "name": "Requirements (third party)",
+     "url": "https://www.ilmkidunya.com/jobs/deputy-manager-jobs-in-central-power-purchasing-agency-guarantee-limited-243212"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Federal Board of Revenue (FPSC 4-B)|MIS Officer, BS-16 (7 posts)",
+   "title": "MIS Officer, BS-16 (7 posts)",
+   "org": "Federal Board of Revenue (FPSC 4-B)",
+   "city": "Anywhere in Pakistan",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.fpsc.gov.pk/jobs",
+   "domicile": "Balochistan",
+   "minAge": null,
+   "maxAge": 33,
+   "expMonths": 0,
+   "req": "Degree in CS, IT or equivalent.",
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "scale",
+    "text": "BPS-16: basic from Rs 33,720 + allowances",
+    "sort": 33720,
+    "note": "Federal starting basic pay, not total salary."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "FPSC jobs (official)",
+     "url": "https://www.fpsc.gov.pk/jobs"
+    },
+    {
+     "name": "BPS-16 federal pay scale (third party)",
+     "url": "https://pakjobsolution.com/bps-16-salary-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|National Highways & Motorway Police (FPSC 4-B)|Computer Operator, BS-16 (3 posts)",
+   "title": "Computer Operator, BS-16 (3 posts)",
+   "org": "National Highways & Motorway Police (FPSC 4-B)",
+   "city": "Anywhere in Pakistan",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://www.fpsc.gov.pk/jobs",
+   "domicile": "Balochistan",
+   "minAge": null,
+   "maxAge": 33,
+   "expMonths": 0,
+   "req": "Bachelor’s degree in Computer Science.",
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "scale",
+    "text": "BPS-16: basic from Rs 33,720 + allowances",
+    "sort": 33720,
+    "note": "Federal starting basic pay, not total salary."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "FPSC jobs (official)",
+     "url": "https://www.fpsc.gov.pk/jobs"
+    },
+    {
+     "name": "BPS-16 federal pay scale (third party)",
+     "url": "https://pakjobsolution.com/bps-16-salary-2026/"
+    }
+   ]
+  },
+  {
+   "id": "reviewed|Sindh Energy Department (SPSC 07/2026)|Programmer, BS-17",
+   "title": "Programmer, BS-17",
+   "org": "Sindh Energy Department (SPSC 07/2026)",
+   "city": "Sindh",
+   "deadline": "2026-12-14",
+   "published": null,
+   "firstSeen": null,
+   "url": "https://pakjobalert.pk/spsc-advertisement-07-2026/",
+   "domicile": "Sindh",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": "Eligibility details not checked.",
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published in the source read",
+    "sort": 0,
+    "note": "Pay scale is BPS-17."
+   },
+   "it": true,
+   "reviewed": true,
+   "sources": [
+    {
+     "name": "SPSC summary (third party)",
+     "url": "https://pakjobalert.pk/spsc-advertisement-07-2026/"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|DEPUTY DIRECTOR (STAT.)|2027-01-01",
+   "title": "DEPUTY DIRECTOR (STAT.)",
+   "org": "AGRICULTURE DEPARTMENT",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|STENOGRAPHER|2027-01-01",
+   "title": "STENOGRAPHER",
+   "org": "BOARD OF REVENUE, PUNJAB",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|JUNIOR CLERK|2027-01-01",
+   "title": "JUNIOR CLERK",
+   "org": "REVENUE DEPARTMENT/DEPUTY COMMISSIONER OFFICE, RAWALPINDI",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|STENOGRAPHER|2027-01-01",
+   "title": "STENOGRAPHER",
+   "org": "DEPUTY COMMISSIONER OFFICE, MULTAN (BOARD OF REVENUE)",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|JUNIOR CLERK|2027-01-01",
+   "title": "JUNIOR CLERK",
+   "org": "DEPUTY COMMISSIONER OFFICE, MULTAN (BOARD OF REVENUE)",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|PROBATION/ PAROLE OFFICER|2027-01-01",
+   "title": "PROBATION/ PAROLE OFFICER",
+   "org": "PUNJAB PROBATION AND PAROLE SERVICE (IN PUNJAB HOME DEPARTMENT)",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|CIVIL DEFENCE OFFICER/ CHIEF STAFF OFFICER/ PROVINCIAL RESCUE OFFICER|2027-01-01",
+   "title": "CIVIL DEFENCE OFFICER/ CHIEF STAFF OFFICER/ PROVINCIAL RESCUE OFFICER",
+   "org": "CIVIL DEFENCE PUNJAB HOME DEPARTMENT",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|JUNIOR CLERK|2027-01-01",
+   "title": "JUNIOR CLERK",
+   "org": "DEPUTY COMMISSIONER OFFICE, MURREE (BOARD OF REVENUE)",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|GIS PROGRAMMER|2027-01-01",
+   "title": "GIS PROGRAMMER",
+   "org": "FORESTRY AND WILDLIFE DEPARTMENT",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": true,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "ppsc|NETWORK ADMINISTRATOR|2027-01-01",
+   "title": "NETWORK ADMINISTRATOR",
+   "org": "FORESTRY AND WILDLIFE DEPARTMENT",
+   "city": null,
+   "deadline": "2027-01-01",
+   "published": null,
+   "firstSeen": "2026-12-22",
+   "url": "https://www.ppsc.gop.pk/Jobs.aspx",
+   "domicile": "Punjab",
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": true,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.ppsc.gop.pk/Jobs.aspx"
+    }
+   ]
+  },
+  {
+   "id": "fpsc|GR – Consolidated Advertisement No. 4A/2026 & 4B/2026|2026-11-30",
+   "title": "GR – Consolidated Advertisement No. 4A/2026 & 4B/2026",
+   "org": "Federal Public Service Commission, published November 30, 2026",
+   "city": null,
+   "deadline": null,
+   "published": "2026-11-30",
+   "firstSeen": null,
+   "url": "https://www.fpsc.gov.pk/jobs",
+   "domicile": null,
+   "minAge": null,
+   "maxAge": null,
+   "expMonths": 0,
+   "req": null,
+   "check": [],
+   "block": null,
+   "ready": false,
+   "priority": 9,
+   "note": null,
+   "pay": {
+    "type": "none",
+    "text": "Not published",
+    "sort": 0,
+    "note": "Open the advertisement for pay."
+   },
+   "it": false,
+   "reviewed": false,
+   "sources": [
+    {
+     "name": "Official page",
+     "url": "https://www.fpsc.gov.pk/jobs"
+    }
+   ]
+  }
+ ]
+}
