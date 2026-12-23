@@ -1,27 +1,28 @@
 // Written by update.mjs. Do not edit.
 const LIVE = {
- "checkedAt": "2026-12-22T10:45:59.572Z",
+ "checkedAt": "2026-12-23T09:35:43.683Z",
  "sites": [
   {
    "key": "ppsc",
    "name": "Punjab PSC",
    "url": "https://www.ppsc.gop.pk/Jobs.aspx",
-   "ok": true,
-   "lastOk": "2026-12-22"
+   "ok": false,
+   "lastOk": "2026-12-22",
+   "error": "fetch failed"
   },
   {
    "key": "psca",
    "name": "Punjab Safe Cities",
    "url": "https://psca.gop.pk/career/",
    "ok": true,
-   "lastOk": "2026-12-22"
+   "lastOk": "2026-12-23"
   },
   {
    "key": "cppa",
    "name": "CPPA-G",
    "url": "https://www.cppa.gov.pk/career",
    "ok": true,
-   "lastOk": "2026-12-22"
+   "lastOk": "2026-12-23"
   },
   {
    "key": "fpsc",
@@ -29,7 +30,7 @@ const LIVE = {
    "url": "https://www.fpsc.gov.pk/jobs",
    "ok": false,
    "lastOk": "2026-12-01",
-   "error": "page read but no listings recognised"
+   "error": "fetch failed"
   }
  ],
  "items": [
