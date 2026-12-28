@@ -1,6 +1,6 @@
 // Written by update.mjs. Do not edit.
 const LIVE = {
- "checkedAt": "2026-12-27T09:50:17.591Z",
+ "checkedAt": "2026-12-28T10:52:12.077Z",
  "sites": [
   {
    "key": "ppsc",
@@ -15,14 +15,14 @@ const LIVE = {
    "name": "Punjab Safe Cities",
    "url": "https://psca.gop.pk/career/",
    "ok": true,
-   "lastOk": "2026-12-27"
+   "lastOk": "2026-12-28"
   },
   {
    "key": "cppa",
    "name": "CPPA-G",
    "url": "https://www.cppa.gov.pk/career",
    "ok": true,
-   "lastOk": "2026-12-27"
+   "lastOk": "2026-12-28"
   },
   {
    "key": "fpsc",
