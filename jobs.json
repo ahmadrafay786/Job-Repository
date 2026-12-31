@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-30T10:20:01.300Z",
+ "checkedAt": "2026-12-31T10:12:34.309Z",
  "sites": [
   {
    "name": "Punjab PSC",
@@ -10,13 +10,13 @@
   {
    "name": "Punjab Safe Cities",
    "ok": true,
-   "lastOk": "2026-12-30",
+   "lastOk": "2026-12-31",
    "url": "https://psca.gop.pk/career/"
   },
   {
    "name": "CPPA-G",
    "ok": true,
-   "lastOk": "2026-12-30",
+   "lastOk": "2026-12-31",
    "url": "https://www.cppa.gov.pk/career"
   },
   {
